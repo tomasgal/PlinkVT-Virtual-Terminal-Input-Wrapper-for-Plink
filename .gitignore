@@ -1,0 +1,11 @@
+*.exe
+*.dll
+*.pdb
+*.zip
+install.json
+upstream/
+bin/
+*.log
+profiles.json
+
+.candidate/

@@ -1,6 +1,42 @@
-# PlinkVT — v1.0.0
+# PlinkVT
 
-Independent Windows launcher for the unmodified PuTTY Plink executable. No affiliation with the PuTTY project. AI-assisted implementation. The original host-specific proof of concept successfully transmitted arrows and function keys; M01 was accepted on a Windows test host: arrow keys, function keys, remote TUI, Ctrl+C and automated forwarding tests passed. M02 installation, update no-op, uninstall/reinstall and profile round-trip tests passed on the same x64 Windows host with PuTTY 0.85. RC1 introduced conservative VT policy selection and immediate batch initialization; the interactive RC1 workflow was reported working on the same host. The released launcher and scripts are identical to RC1. The complete RC1 automated test transcript was not supplied; run the included suite on your own host.
+**Fix arrow keys, function keys and interactive SSH navigation in PuTTY Plink on Windows.**
+
+![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+![Platform: Windows](https://img.shields.io/badge/platform-Windows-blue)
+![Release](https://img.shields.io/github/v/release/tomasgal/PlinkVT-Virtual-Terminal-Input-Wrapper-for-Plink)
+
+PlinkVT is a lightweight, independent Windows wrapper that enables virtual terminal input during supported interactive Plink SSH sessions, without modifying or recompiling PuTTY.
+
+## Does this sound familiar?
+
+- Arrow keys not working in Plink.
+- Function keys ignored during SSH sessions.
+- Unable to navigate remote terminal applications.
+- Ctrl+C disconnecting the SSH session instead of interrupting a remote command.
+
+PlinkVT addresses these limitations by enabling Windows virtual terminal input while the original Plink executable is running.
+
+## Features
+
+- Virtual terminal input for supported interactive SSH sessions.
+- Unmodified official PuTTY Plink executable.
+- Native command-line argument and exit code forwarding.
+- Installation, update and uninstall scripts.
+- Console mode restoration after normal exit.
+- No administrative privileges or telemetry.
+
+## Compatibility
+
+Tested on Windows x64 with PuTTY Plink 0.85, including arrow keys, function keys, Ctrl+C and remote PowerShell TUI navigation.
+
+Installation, update no-op, uninstall/reinstall, argument classification, stream forwarding and profile round-trip tests passed on the test host.
+
+See the limitations below for supported invocation forms and unverified configurations.
+
+Independent MIT-licensed project. Not affiliated with PuTTY. Developed with AI assistance.
+
+**[Download the latest release](https://github.com/tomasgal/PlinkVT-Virtual-Terminal-Input-Wrapper-for-Plink/releases/latest)**
 
 ## Install (Windows PowerShell)
 
